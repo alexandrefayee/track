@@ -26,6 +26,12 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "extra": {
+      "eas": {
+        "projectId": "d411ac65-e73e-4495-8212-034c5b8cd956"
+      }
+    },
+    "owner": "alexfaye"
   }
 }
